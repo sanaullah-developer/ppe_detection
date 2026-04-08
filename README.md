@@ -68,7 +68,7 @@ After training, the notebook runs inference on test images and saves the results
 
 ## Notes
 
-- The notebook was originally designed for Google Colab. Some paths may need adjustment for local execution.
+- The notebook was originally designed for Google Colab. Some paths may need adjustment if you run it locally.
 - Training may take several hours depending on your hardware.
 - Adjust hyperparameters in the training cell as needed for your use case.
 
